@@ -1,0 +1,72 @@
+{
+  "appName": "Praise & Worship GPSDI Ekklesia Makassar",
+  "version": "1.0.24",
+  "buildNumber": 124,
+  "releaseDate": "2026-12-31",
+  "developerLocation": "Pusat Cloud & Pembaruan GPSDI Ekklesia Makassar",
+  "minCompatibleVersion": "1.0.0",
+  "criticalHotfix": true,
+  "changelog": [
+    "☁️ CLOUD UPDATE ONLINE AKTIF (GITHUB RELEASES RESMI): Terhubung ke server online https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi — update jarak jauh ke semua gereja (Jakarta, Toraja, Makassar, Surabaya, dll.) cukup 1 klik! Mendukung update cepat app.asar (~13 MB) dengan verifikasi SHA-256, backup otomatis, progress bar live, & auto-restart (fallback otomatis ke installer penuh jika diperlukan).",
+    "📄 SCANNER STRUK & DOKUMEN ALA PDF FLATBED (AUTO-LURUSKAN & BERSIH): Fitur Scan Dokumen kini dilengkapi pelurusan kertas melengkung (edge un-bowing + 2-pass text-line dewarping) dan mode default [PDF Rapi] yang otomatis menghapus seluruh pinggiran meja, bayangan tangan, noda lipatan, serta menambah margin putih rapi seperti hasil scan PDF asli — teks & angka 100% persis seperti di foto!",
+    "📝 FITUR BARU OCR OFFLINE (BACA TEKS DARI FOTO/SCAN): Tombol [Baca Teks (OCR)] di jendela Scan Dokumen memakai engine OCR bawaan Windows 10/11 (0 MB tambahan installer, 100% offline) dengan perataan baris otomatis — hasil teks bisa diedit, disalin, disimpan .TXT, dikirim ke Edit Lagu, atau ke Warta Jemaat",
+    "📷 FITUR BARU SCAN DOKUMEN / STRUK / FOTO DI MENU FILE (100% OFFLINE): Upload foto struk/kertas/dokumen, aplikasi otomatis mendeteksi tepi kertas, meluruskan sudut miring (perspective deskew), menghilangkan bayangan & warna latar meja (Magic Color, Dokumen B&W, Grayscale, Asli), lalu simpan ke PNG/JPG/PDF atau langsung masukkan ke Library Media",
+    "📜 SCROLL & SLOT TANPA BATAS DI LIBRARY MEDIA: Menghapus batas 8 slot statis pada Library Media dan menambahkan scrollbar vertikal halus agar seluruh video/foto yang ditambahkan tetap terlihat dan bisa digulir ke bawah, lengkap dengan tombol hapus (×) per item saat kursor diarahkan",
+    "💾 FIX SIMPAN PENGATURAN CANVAS EDIT LAGU: Pengaturan format di Canvas Edit Lagu (font, ukuran, warna, perataan, jarak baris, tebal/miring/garis bawah) serta perubahan lirik lagu lama kini tersimpan permanen ke song_edits.json & localStorage dan tidak hilang lagi saat dibuka ulang atau aplikasi direstart",
+    "📐 SAMAKAN SKALA 1:1 FONT LAYAR JEMAAT (SIZE J) & STAGE (SIZE S): Menghapus pengecilan preview * 0.45 yang membuat 34px di Layar Jemaat tampil hanya 15px (lebih kecil dari Stage 22px!), serta menyamakan rumus skala layar proyektor & Stage ke x3.6 linear agar angka 22 == 22 dan 34 lebih besar dari 22",
+    "🔤 FIX RESPON INSTAN FONT (SIZE J): Perbaiki bug deduplikasi di audience.html yang sebelumnya memeriksa state.fontSize (undefined) alih-alih state.audienceStyle.fontSize sehingga perubahan Size J terlewat, ubah skala font proyektor ke linear responsif tanpa mentok batas atas, & tunda tulis localStorage secara asinkron agar Size J langsung merespons 0ms seperti Size S",
+    "✨ FORMAT LIRIK LAGU BAWAAN DI MENU FILE (EW2009, EW6/EW7, FREESHOW, OPENSONG, OPENLP, CHORDPRO, RTF, TXT, JSON): Konversi & import lirik lagu langsung di dalam aplikasi 100% offline tanpa aplikasi converter luar — lengkap dengan pratinjau slide, pencarian, pilih file/folder/drag-and-drop, filter duplikat, dan ekspor .TXT/.JSON",
+    "🖥️ FIX MODE EXTEND OTOMATIS (ANTI-DUPLICATE): Memperbaiki bug fatal kode Win32 SetDisplayConfig yang sebelumnya memakai 0x82 (DUPLICATE/CLONE) menjadi 0x84 (EXTEND). Kini saat aplikasi aktif, Windows otomatis tetap di mode Extend (dengan pengecekan QueryDisplayConfig tanpa flicker layar)",
+    "🔄 SINKRONISASI PENUH QR OPERATOR PUSAT: Jadwal Ibadah (Schedule), daftar lagu Library, daftar slide aktif, dan tombol Live Ayat Alkitab (rentang ayat & pencarian cepat) dari HP/Tablet kini terhubung & tersinkron real-time dengan aplikasi laptop",
+    "📷 FIX SCAN QR DI HP: Perbaiki ukuran SVG QR yang sebelumnya meluap keluar kotak putih & memotong sudut finder pattern, tingkatkan kontras hitam-putih murni (#000/#fff), serta tambah quiet zone standar ISO/IEC 18004 (margin 4 modul) agar langsung terbaca cepat oleh semua kamera HP & Google Lens",
+    "🔔 PANEL PESAN DI DEPAN LIBRARY MEDIA & FIX QR FREEZE: Menambahkan [PANEL PESAN] tepat di depan Library Media yang berkedip otomatis saat ada pesan masuk belum dibaca & diam saat tidak ada pesan. Optimasi generator QR menjadi 1 <path> SVG + cache instan sehingga modal QR Remote selalu terbuka cepat tanpa freeze",
+    "📱 QR REMOTE 4 PERAN & INTERCOM 2 ARAH: Tambah tombol [QR REMOTE] berisi 4 kode QR (QR WL, QR PEMUSIK, QR PENDETA, QR OPERATOR PUSAT) untuk komunikasi pesan 2 arah real-time antara HP/Tablet & Operator lengkap dengan notifikasi masuk, suara chime, kutipan balasan [Balas], & filter peran",
+    "🎬 FFmpeg 6.1.1 TERINTEGRASI (ALL VIDEO FORMATS): Bundel resmi ffmpeg.exe agar semua format video (.wmv, .avi, .mkv, .mov, .flv, .mpg, .mpeg, .m4v, .3gp, .ts, .mts, .vob, .ogv, .divx, .asf, serta .mp4/.webm codec H.265/DivX/AC3) otomatis dikonversi & diputar mulus di dalam aplikasi",
+    "🎥 KOMPATIBILITAS KAMERA SEMUA LAPTOP WINDOWS 10/11: Mengaktifkan kembali MediaFoundation secara default agar kamera laptop modern & USB/HDMI capture card langsung terdeteksi, ditambah watchdog fallback otomatis & tombol pintas Pengaturan Privasi Kamera Windows",
+    "🎥 CAMERA BEBAS FREEZE (ZERO-COPY GPU IMAGEBITMAP): Transfer ImageBitmap zero-copy + requestVideoFrameCallback langsung ke layar proyektor & stage",
+    "📽️ IMPORT PPT & PDF RESMI: Tombol [PPT / PDF] kini dapat membuka & mengekstrak file PowerPoint (.pptx, .ppt, .pps, .ppsx) dan PDF (.pdf) menjadi slide Full HD 1080p secara mulus",
+    "⚡ ULTRA-FAST SYNC: Perpindahan teks lirik di layar proyektor jemaat kini instan 0-milidetik (bebas delay/lag)",
+    "🔤 KONTROL FONT TEKS BERJALAN: Tombol ubah ukuran font Running Text Atas & Bawah langsung dari layar kontrol",
+    "🎸 TOGGLE CHORD STAGE: Tombol [Hapus Chord / Tampilkan Chord] cepat untuk layar monitor musisi",
+    "🛡️ LISENSI RESMI: Status lisensi terverifikasi 'Lisensi Aktif' (Permanen) & 'Trial 30 Hari' pada header",
+    "🎨 LOGO BARU EKKLESIA: Ikon multi-resolusi & logo resmi GPSDI Ekklesia Makassar",
+    "☁️ AUTO-UPDATE CERDAS: Deteksi otomatis pembaruan fitur baru setiap aplikasi dibuka & opsi pembaruan lokal/cloud"
+  ],
+  "hotpatch": {
+    "files": [
+      {
+        "path": "src/audience.html",
+        "description": "Layar proyektor jemaat ultra-responsif 0-milidetik"
+      },
+      {
+        "path": "src/css/audience.css",
+        "description": "Stylesheet layar proyektor jemaat bebas animasi delay"
+      },
+      {
+        "path": "src/js/jss_ui_controller.js",
+        "description": "Pengendali antarmuka & kontrol ukuran teks berjalan"
+      },
+      {
+        "path": "src/js/ota_updater.js",
+        "description": "Sistem pembaruan otomatis & notifikasi rilis fitur baru"
+      },
+      {
+        "path": "main.js",
+        "description": "Engine utama aplikasi & IPC background throttling unthrottled"
+      }
+    ]
+  },
+  "asarUpdate": {
+    "url": "https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi/releases/download/v1.0.24/app.asar",
+    "fileName": "app.asar",
+    "size": 13369578,
+    "sha256": "5BEA930C21B20EF91BD909298F9BC6206DA3523CD110109BAEF8CE4BCF38DB4C"
+  },
+  "fullInstaller": {
+    "url": "https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi/releases/download/v1.0.24/Praise-Worship-GPSDI-Ekklesia-Makassar-Setup-1.0.24.exe",
+    "fileName": "Praise-Worship-GPSDI-Ekklesia-Makassar-Setup-1.0.24.exe",
+    "size": 102198195,
+    "sha256": "9FD4BDAE293CFD299AE9EEEAB6E4F28B4B145AFFCCBC9876F74E94868E15AE44"
+  },
+  "requiresFullInstaller": false
+}
