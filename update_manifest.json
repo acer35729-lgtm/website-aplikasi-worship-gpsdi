@@ -1,12 +1,13 @@
 {
     "appName":  "Praise \u0026 Worship GPSDI Ekklesia Makassar",
-    "version":  "1.0.25",
-    "buildNumber":  125,
+    "version":  "1.0.26",
+    "buildNumber":  126,
     "releaseDate":  "2027-01-01",
     "developerLocation":  "Pusat Cloud \u0026 Pembaruan GPSDI Ekklesia Makassar",
     "minCompatibleVersion":  "1.0.0",
     "criticalHotfix":  true,
     "changelog":  [
+                      "✨ PERBESAR \u0026 PERJELAS TEKS MOTTO LAYAR JEMAAT: Kalimat \"Layanilah Tuhan dengan segenap hatimu bukan untuk manusia\" di layar Worship GPSDI diperbesar hampir 2× (hingga 40px), warna putih cerah bercahaya lembut di dalam bingkai navy transparan bertepi emas agar sangat jelas, hidup, nyaman di mata, dan mudah dibaca jemaat dari jauh bahkan di atas latar terang.",
                       "🛡️ FIX TOMBOL [LOGO] \u0026 [WORSHIP GPSDI] DI LAYAR PROYEKTOR JEMAAT: Memperbaiki bug yang membuat logo bulat besar \u0026 tulisan Praise \u0026 Worship GPSDI tetap muncul/menempel di layar proyektor jemaat walau sudah disembunyikan di laptop. Kini layar standby hero hanya muncul saat tombol [WORSHIP GPSDI] aktif, dan menekan [LOGO] / [WORSHIP GPSDI] / [CLEAR TEKS] / [CLEAR ALL] langsung membersihkan layar proyektor secara instan 0ms!",
                       "☁️ CLOUD UPDATE ONLINE AKTIF (GITHUB RELEASES RESMI): Terhubung ke server online https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi — update jarak jauh ke semua gereja (Jakarta, Toraja, Makassar, Surabaya, dll.) cukup 1 klik! Mendukung update cepat app.asar (~13 MB) dengan verifikasi SHA-256, backup otomatis, progress bar live, \u0026 auto-restart (fallback otomatis ke installer penuh jika diperlukan).",
                       "📄 SCANNER STRUK \u0026 DOKUMEN ALA PDF FLATBED (AUTO-LURUSKAN \u0026 BERSIH): Fitur Scan Dokumen kini dilengkapi pelurusan kertas melengkung (edge un-bowing + 2-pass text-line dewarping) dan mode default [PDF Rapi] yang otomatis menghapus seluruh pinggiran meja, bayangan tangan, noda lipatan, serta menambah margin putih rapi seperti hasil scan PDF asli — teks \u0026 angka 100% persis seperti di foto!",
@@ -57,17 +58,16 @@
                                    }
                                ]
                  },
-    "asarUpdate":  {
-                       "url":  "https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi/releases/download/v1.0.25/app.asar",
-                       "fileName":  "app.asar",
-                       "size":  13374756,
-                       "sha256":  "24C5415618AA3650BBE139117E0A0C1A0901AC19CF21C5FD7ADE322515AB6CF3"
-                   },
     "fullInstaller":  {
-                          "url":  "https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi/releases/download/v1.0.25/Praise-Worship-GPSDI-Online-Updater-1.0.25.exe",
-                          "fileName":  "Praise-Worship-GPSDI-Online-Updater-1.0.25.exe",
+                          "url":  "https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi/releases/download/v1.0.26/Praise-Worship-GPSDI-Online-Updater-1.0.26.exe",
+                          "fileName":  "Praise-Worship-GPSDI-Online-Updater-1.0.26.exe",
                           "size":  293888,
-                          "sha256":  "E56CE95616161A2DB873CEBA443D7BEE4459EA13FB1B834F965B3E2548FF6DE9"
+                          "sha256":  "3BE4D0EBC5EDB753BBF0F3F0894FAB0DE62B62A84F9DB6C3B87A14E7AE75475B"
                       },
-    "requiresFullInstaller":  false
+    "asarUpdate":  {
+                       "url":  "https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi/releases/download/v1.0.26/app.asar",
+                       "fileName":  "app.asar",
+                       "size":  13375403,
+                       "sha256":  "E9ACE22285DBA3972C3918E644579AAB035A6013DE23171E8CD4BBCE16B2120B"
+                   }
 }
