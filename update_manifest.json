@@ -65,8 +65,8 @@
     "fullInstaller":  {
                           "url":  "https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi/releases/download/v1.0.24/Praise-Worship-GPSDI-Online-Updater-1.0.24.exe",
                           "fileName":  "Praise-Worship-GPSDI-Online-Updater-1.0.24.exe",
-                          "size":  291328,
-                          "sha256":  "990AB7E6E68C98A3057424068FF609E6315A68F35239279AF2FA72597894D2BA"
+                          "size":  293888,
+                          "sha256":  "F166E72E4FB4312F9201BC2E61776C088DA40654103645B235C1BD47A76CC60B"
                       },
     "requiresFullInstaller":  false
 }
