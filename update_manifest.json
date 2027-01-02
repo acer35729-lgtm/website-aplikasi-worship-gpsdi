@@ -1,12 +1,13 @@
 {
     "appName":  "Praise \u0026 Worship GPSDI Ekklesia Makassar",
-    "version":  "1.0.27",
-    "buildNumber":  127,
+    "version":  "1.0.28",
+    "buildNumber":  128,
     "releaseDate":  "2027-01-02",
     "developerLocation":  "Pusat Cloud \u0026 Pembaruan GPSDI Ekklesia Makassar",
     "minCompatibleVersion":  "1.0.0",
     "criticalHotfix":  true,
     "changelog":  [
+                      "🎸 FIX MONITOR ALTAR / PEMUSIK (CHORD DI ATAS LIRIK + FULLSCREEN \u0026 PUTAR LAYAR): Memperbaiki CSS chord di HP/Tablet agar chord kuning tampil terpisah rapi tepat DI ATAS lirik (identik 100% dengan layar Stage/Operator, termasuk di pratinjau Slide Berikutnya!), serta menambah mode Layar Penuh sejati (auto-hide toolbar + tombol NEXT ON/OFF + fallback CSS fullscreen untuk HP iOS/Android) dan tombol PUTAR (mode Berdiri/Portrait \u0026 Layar Lebar/Landscape).",
                       "📺 MONITOR PROYEKTOR \u0026 ALTAR NIRKABEL 0ms (HP/TABLET/SMART TV): Tambah 2 kode QR baru di menu [QR REMOTE]: [QR MONITOR JEMAAT] (tampilan penuh proyektor: lirik, ayat, running text, logo/standby, latar gambar) dan [QR MONITOR ALTAR / PEMUSIK] (lirik + chord kontras, tombol CHORD ON/OFF lokal per perangkat, pratinjau slide berikutnya, jam ibadah, \u0026 alert pesan operator). Menggunakan real-time SSE Push + TCP_NODELAY tanpa delay \u0026 tanpa kuota internet, lengkap dengan Layar Penuh \u0026 Wake Lock agar layar tidak mati!",
                       "✨ PERBESAR \u0026 PERJELAS TEKS MOTTO LAYAR JEMAAT: Kalimat \"Layanilah Tuhan dengan segenap hatimu bukan untuk manusia\" di layar Worship GPSDI diperbesar hampir 2× (hingga 40px), warna putih cerah bercahaya lembut di dalam bingkai navy transparan bertepi emas agar sangat jelas, hidup, nyaman di mata, dan mudah dibaca jemaat dari jauh bahkan di atas latar terang.",
                       "🛡️ FIX TOMBOL [LOGO] \u0026 [WORSHIP GPSDI] DI LAYAR PROYEKTOR JEMAAT: Memperbaiki bug yang membuat logo bulat besar \u0026 tulisan Praise \u0026 Worship GPSDI tetap muncul/menempel di layar proyektor jemaat walau sudah disembunyikan di laptop. Kini layar standby hero hanya muncul saat tombol [WORSHIP GPSDI] aktif, dan menekan [LOGO] / [WORSHIP GPSDI] / [CLEAR TEKS] / [CLEAR ALL] langsung membersihkan layar proyektor secara instan 0ms!",
@@ -60,16 +61,16 @@
                                ]
                  },
     "fullInstaller":  {
-                          "url":  "https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi/releases/download/v1.0.27/Praise-Worship-GPSDI-Online-Updater-1.0.27.exe",
-                          "fileName":  "Praise-Worship-GPSDI-Online-Updater-1.0.27.exe",
+                          "url":  "https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi/releases/download/v1.0.28/Praise-Worship-GPSDI-Online-Updater-1.0.28.exe",
+                          "fileName":  "Praise-Worship-GPSDI-Online-Updater-1.0.28.exe",
                           "size":  293888,
-                          "sha256":  "411505C7DCEB58672C7D00D8D77137999716E8765B7C1023F0F8B93211766D4F"
+                          "sha256":  "BF1D109F39B43B39D2B48EA4A19E614DFC97040A4DFB4B5A92941A04B84F2319"
                       },
     "requiresFullInstaller":  false,
     "asarUpdate":  {
-                       "url":  "https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi/releases/download/v1.0.27/app.asar",
+                       "url":  "https://github.com/acer35729-lgtm/website-aplikasi-worship-gpsdi/releases/download/v1.0.28/app.asar",
                        "fileName":  "app.asar",
-                       "size":  13416697,
-                       "sha256":  "1D8F71329F4756296371F87BF14246B4228CEE0C84471CA18488E79CB90D9603"
+                       "size":  13426321,
+                       "sha256":  "5966A1318B3D0612B77F4E23EE514557598D28252DD046C289F9A209CDF75506"
                    }
 }
